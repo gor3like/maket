@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coffee Time</title>
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="page-wrapper">
+   
+        <header class="header">
+            <div class="logo">
+                <span>coffee time</span>
+                <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M17 8h1a4 4 0 1 1 0 8h-1"/>
+                    <path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"/>
+                    <line x1="6" y1="2" x2="6" y2="4"/>
+                    <line x1="10" y1="2" x2="10" y2="4"/>
+                    <line x1="14" y1="2" x2="14" y2="4"/>
+                </svg>
+            </div>
+
+            <nav class="nav">
+                <a href="#menu" class="nav-item nav-menu">
+                    <span>меню</span>
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <line x1="3" y1="6" x2="21" y2="6"/>
+                        <line x1="3" y1="12" x2="21" y2="12"/>
+                        <line x1="3" y1="18" x2="21" y2="18"/>
+                    </svg>
+                </a>
+                <a href="#reviews" class="nav-item nav-reviews">
+                    <span>Отзывы</span>
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <circle cx="12" cy="12" r="10"/>
+                        <path d="M8 14s1.5 2 4 2 4-2 4-2"/>
+                        <line x1="9" y1="9" x2="9.01" y2="9"/>
+                        <line x1="15" y1="9" x2="15.01" y2="9"/>
+                    </svg>
+                </a>
+                <a href="#contacts" class="nav-item nav-contacts">
+                    <span>Контакты</span>
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                    </svg>
+                </a>
+            </nav>
+        </header>
+
+        <main>
+   
+            <section id="menu" class="menu-section">
+                <h1 class="section-title">Меню</h1>
+
+                <div class="menu-grid">
+                    <div class="menu-card">
+                        <img src="classic-coffee.png" alt="Классическое кофе" class="menu-img">
+                        <h2 class="menu-category">классическое кофе</h2>
+                        <ul class="menu-list">
+                            <li>американо - 149 руб.</li>
+                            <li>капучино - 149 руб.</li>
+                        </ul>
+                    </div>
+
+                    <div class="menu-card">
+                        <img src="signature-coffee.png" alt="Авторское кофе" class="menu-img">
+                        <h2 class="menu-category">авторское кофе</h2>
+                        <ul class="menu-list">
+                            <li>Снежный Латте с кокосом<br>- 239 руб.</li>
+                            <li>Раф «Ореховый пломбир»<br>- 239 руб.</li>
+                        </ul>
+                    </div>
+
+                    <div class="menu-card">
+                        <img src="desserts.png" alt="Десерты" class="menu-img">
+                        <h2 class="menu-category">Десерты</h2>
+                        <ul class="menu-list">
+                            <li>Классический синнабон<br>- 280</li>
+                            <li>Черничный чизкейк<br>- 280 руб.</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+
+            <section id="reviews" class="reviews-contacts-section">
+                <div class="reviews-block">
+                    <h2 class="reviews-title">Latest reviews</h2>
+                    <div class="reviews-grid">
+                        <div class="review-card">
+                            <div class="stars">☆☆☆☆☆</div>
+                            <h3 class="review-heading">Review title</h3>
+                            <p class="review-body">Review body</p>
+                            <div class="reviewer">
+                                <div class="avatar"></div>
+                                <div class="reviewer-info">
+                                    <span class="reviewer-name">Reviewer name</span>
+                                    <span class="review-date">Date</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="review-card">
+                            <div class="stars">☆☆☆☆☆</div>
+                            <h3 class="review-heading">Review title</h3>
+                            <p class="review-body">Review body</p>
+                            <div class="reviewer">
+                                <div class="avatar"></div>
+                                <div class="reviewer-info">
+                                    <span class="reviewer-name">Reviewer name</span>
+                                    <span class="review-date">Date</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="review-card">
+                            <div class="stars">☆☆☆☆☆</div>
+                            <h3 class="review-heading">Review title</h3>
+                            <p class="review-body">Review body</p>
+                            <div class="reviewer">
+                                <div class="avatar"></div>
+                                <div class="reviewer-info">
+                                    <span class="reviewer-name">Reviewer name</span>
+                                    <span class="review-date">Date</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contacts-block" id="contacts">
+                    <h3>контакты</h3>
+                    <p>мельницовая 5 ул. тел-7 999-333 51 </p>
+                    <p>работаем до 8:00 - 22:00 без выходных</p>
+                </div>
+            </section>
+        </main>
+
+
+        <footer class="footer">
+            <div class="footer-socials">
+                <div class="figma-logo">
+                    <svg width="22" height="32" viewBox="0 0 38 57" fill="none" stroke="currentColor" stroke-width="4">
+                        <path d="M19 28.5A9.5 9.5 0 1 1 28.5 19 9.5 9.5 0 0 1 19 28.5Z"/>
+                        <path d="M9.5 47.5A9.5 9.5 0 0 1 19 38v9.5a9.5 9.5 0 0 1-9.5 0Z"/>
+                        <path d="M19 0v19h9.5a9.5 9.5 0 1 0 0-19H19Z"/>
+                        <path d="M0 9.5A9.5 9.5 0 0 0 9.5 19H19V0H9.5A9.5 9.5 0 0 0 0 9.5Z"/>
+                        <path d="M0 28.5A9.5 9.5 0 0 0 9.5 38H19V19H9.5A9.5 9.5 0 0 0 0 28.5Z"/>
+                    </svg>
+                </div>
+                <div class="social-icons">
+                    <span>𝕏</span>
+                    <span>📷</span>
+                    <span>▶</span>
+                    <span>in</span>
+                </div>
+            </div>
+
+            <div class="footer-col">
+                <h4>Use cases</h4>
+                <ul>
+                    <li><a href="#">UI design</a></li>
+                    <li><a href="#">UX design</a></li>
+                    <li><a href="#">Wireframing</a></li>
+                    <li><a href="#">Diagramming</a></li>
+                    <li><a href="#">Brainstorming</a></li>
+                    <li><a href="#">Online whiteboard</a></li>
+                    <li><a href="#">Team collaboration</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Explore</h4>
+                <ul>
+                    <li><a href="#">Design</a></li>
+                    <li><a href="#">Prototyping</a></li>
+                    <li><a href="#">Development features</a></li>
+                    <li><a href="#">Design systems</a></li>
+                    <li><a href="#">Collaboration features</a></li>
+                    <li><a href="#">Design process</a></li>
+                    <li><a href="#">FigJam</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Resources</h4>
+                <ul>
+                    <li><a href="#">Blog</a></li>
+                    <li><a href="#">Best practices</a></li>
+                    <li><a href="#">Colors</a></li>
+                    <li><a href="#">Color wheel</a></li>
+                    <li><a href="#">Support</a></li>
+                    <li><a href="#">Developers</a></li>
+                    <li><a href="#">Resource library</a></li>
+                </ul>
+            </div>
+        </footer>
+    </div>
+
+</body>
+</html>
+    
